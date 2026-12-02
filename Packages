@@ -6,11 +6,11 @@ Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64e
-Version: 2.9.80
+Version: 2.9.81
 Installed-Size: 46772
-Filename: debs/vFake_2.9.80.deb
-Size: 12621840
-MD5sum: 46d61d12632db0be47a25fdbed7cdd46
-SHA1: 6ebb9ccbeea157f9202c4765c9f6a5c0d2706b7e
-SHA256: 86c87ffddc7842a14a2aabb493539e919d5c9f5861491fe87dcd648bc726937a
+Filename: debs/vFake_2.9.81.deb
+Size: 12624990
+MD5sum: de1766793d02c504e50dcdea43a197e4
+SHA1: 32d0e9e2227713d5963f3158a7dd509237c3af17
+SHA256: a6f0d5a2280f8165e7550f87fbabd0a19b039899a9b5bce271f0131951264aa5
 
