@@ -1,16 +1,16 @@
 Package: com.vif.tool
 Name: vFake
-Description: vFake 2.9.99k - Dopamine RootHide: By Quang Vinh
+Description: vFake 2.9.99l - Dopamine RootHide: By Quang Vinh
 Maintainer: Quang Vinh
 Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64e
-Version: 2.9.99k
+Version: 2.9.99l
 Installed-Size: 47180
-Filename: debs/vFake_2.9.99k.deb
-Size: 12655364
-MD5sum: 7ebe010d19ba45f9b7570f0927e555d6
-SHA1: 5e44de219a8e061f4a5fe8ef4fd0536d3407467e
-SHA256: 7a99bc9c263dc5a2326b0e6a6592f05654b91e22bb51a338a9b2a29fd0757c8b
+Filename: debs/vFake_2.9.99l.deb
+Size: 12656050
+MD5sum: 198696ffd85cf092640395594aea4d63
+SHA1: 2b4abb7365a2e449683f7810b028923d9484dabd
+SHA256: f6e64e6320f3266bfd3eaeb6b8382458f5a2e868bfbf746508693ed6c8a825b2
 
