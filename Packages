@@ -9,8 +9,8 @@ Architecture: iphoneos-arm64e
 Version: 2.10.5
 Installed-Size: 47212
 Filename: debs/vFake_2.10.5.deb
-Size: 12659586
-MD5sum: f4b67fd9434b7f43c0c776f0fc327232
-SHA1: c379e42de70720b307105bc949d5fcfa1c052d35
-SHA256: 7d93cab747c8907a18955d9fc32eaad21de3e4dcf5ee75f0b5424310dc03db36
+Size: 12659588
+MD5sum: 5e1a112e8358cefbfb6829cc4bc95ad9
+SHA1: ca79b922688bd7494cc9e62ef864b8344d4e8123
+SHA256: 26cdb5a347c0c233f7d7fac5106f7b7462db366b4cdfa7b5b4eb3706eb21f8a1
 
