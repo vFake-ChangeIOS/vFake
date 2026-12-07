@@ -1,32 +1,32 @@
 Package: com.vif.tool
 Name: vFake
-Description: vFake 2.10.44 - Dopamine RootHide: By Quang Vinh
+Description: vFake 2.10.43 - Dopamine RootHide: By Quang Vinh
 Maintainer: Quang Vinh
 Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64
-Version: 2.10.44
+Version: 2.10.43
 Installed-Size: 47296
-Filename: vFake_2.10.44_iphoneos-arm64.deb
-Size: 12688784
-MD5sum: ae6f8ff5df37861b124b10d3aee55eff
-SHA1: 7597f30c5f578e855495997c9b3698da1936a396
-SHA256: cadf916582cb8ed0f3ce31af777781ce21f2400785a7611d3101c304d1041b11
+Filename: vFake_2.10.43_iphoneos-arm64.deb
+Size: 12689040
+MD5sum: 20256f66f50a766bac9b0f5a83d9907e
+SHA1: 19ff57e36d884f91117d5ff0eb8c4c4b7c21b527
+SHA256: 24500bbcbd16be9d061019afc6cd220a9a52bc918d33730ebdf9a5a98bd231b8
 
 Package: com.vif.tool
 Name: vFake
-Description: vFake 2.10.44 - Dopamine RootHide: By Quang Vinh
+Description: vFake 2.10.43 - Dopamine RootHide: By Quang Vinh
 Maintainer: Quang Vinh
 Author: Quang Vinh
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
 Architecture: iphoneos-arm64e
-Version: 2.10.44
+Version: 2.10.43
 Installed-Size: 47296
-Filename: vFake_2.10.44_iphoneos-arm64e.deb
-Size: 12688926
-MD5sum: 2782788d0a86144e9aec9e935c6d3dc9
-SHA1: 84e3b5e8a490b930365dca917374c62afc7fce5a
-SHA256: aa95741daf711b241fd1a2feb669a7b90a6ef25177b1b025f4a8e042ea1428db
+Filename: vFake_2.10.43_iphoneos-arm64e.deb
+Size: 12689032
+MD5sum: c9a259fdcc602519b45655e9791d3342
+SHA1: b6415471e58d18e63b5d1966bd28fafaa82f8773
+SHA256: 760d9f26b6b884cee865bbb7daf45c7d3d883a962e1aefd016c597f71c4e7a65
 
