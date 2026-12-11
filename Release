@@ -1,7 +1,7 @@
 Origin: vFake
 Label: vFake
 Suite: stable
-Version: 2.10.80
+Version: 2.10.81
 Codename: vfake
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
